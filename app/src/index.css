@@ -1,0 +1,98 @@
+body {
+  font-family: 'Poppins', 'Montserrat', Arial, sans-serif;
+  margin: 0;
+  background: #1a1412;
+  color: #fff;
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(100deg, #b71c1c 60%, #f4511e 100%);
+  color: #fff;
+  padding: 64px 0 48px 0;
+  text-align: center;
+  border-bottom: 8px solid #ffd600;
+  box-shadow: 0 8px 48px #b71c1cb8;
+}
+
+/* Section Styles */
+.section {
+  padding: 48px 0;
+}
+.section.dark {
+  background: #212121;
+}
+.section.striped {
+  background: repeating-linear-gradient(
+    -45deg,
+    #2d0707,
+    #2d0707 40px,
+    #f4511e 40px,
+    #f4511e 80px
+  );
+  color: #fff;
+}
+.section.red {
+  background: #b71c1c;
+}
+.section.orange {
+  background: #f4511e;
+  color: #2d0707;
+}
+.section.black {
+  background: #181818;
+}
+
+/* Card/Milestone Styles */
+.card {
+  background: #fff8e1;
+  color: #b71c1c;
+  border-left: 6px solid #f4511e;
+  margin: 24px auto;
+  box-shadow: 0 4px 24px #b71c1c22;
+  padding: 24px 32px;
+  border-radius: 12px 30px 12px 30px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card:hover {
+  box-shadow: 0 6px 40px #ff6f0055;
+  transform: translateY(-4px) scale(1.02);
+}
+
+.quote {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffd600;
+  text-shadow: 2px 2px 8px #b71c1c77;
+  margin: 32px 0;
+}
+
+footer {
+  background: #212121;
+  border-top: 4px solid #f4511e;
+  color: #fff8e1;
+  text-align: center;
+  padding: 18px 0;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.1em;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #faf8f5;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
